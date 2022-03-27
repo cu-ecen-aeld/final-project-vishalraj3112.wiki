@@ -27,7 +27,7 @@ Following other hardware peripherals will be used in the project:
 - [Lvgl gui library for Rpi](https://docs.lvgl.io/master/get-started/quick-overview.html).
 - [GUIslice library for Rpi](https://github.com/ImpulseAdventure/GUIslice).
 - [I2C driver](https://www.kernel.org/doc/Documentation/i2c/dev-interface).
-- [GPIO driver for Linux](https://www.ridgerun.com/developer/wiki/index.php/Gpio-int-test.c as example code).
+- [GPIO driver for Linux](https://www.ridgerun.com/developer/wiki/index.php/Gpio-int-test.c).
 
 
 
