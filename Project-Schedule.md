@@ -13,7 +13,7 @@ Please use these status icons for the status column:
 
 | Target Milestone | Status | Owner  |                         Issue Link                         |
 |------------------|--------|--------|------------------------------------------------------------|
-| Sprint 1         |  :x:   | Anshul | Build the Buildroot image targeted for the hardware and run some basic scripts or code.|
+| Sprint 1         |  :x:   | Anshul | Use Buildroot to build the kernel image.|
 | Sprint 1         |  :x:   | Vishal | Build the Buildroot/yocto image targeted for the hardware including all the necessary GUI libraries.| 
 | Sprint 1         |  :x:   | Vishal | Setup the development environment for GUI development.|                                                
 | Sprint 2         |  :x:   | Anshul | Understand the working of the I2C kernel driver and Interface the temperature and humidity sensor with it. |    
