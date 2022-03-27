@@ -13,11 +13,11 @@ Please use these status icons for the status column:
 
 | Target Milestone | Status | Owner  |                         Issue Link                         |
 |----|----|----|----|
-| Sprint 1         |        | Anshul | 
-| Sprint 1         |        | Vishal |                                                
-| Sprint 2         |        | Anshul |                                                  
-| Sprint 2         |        | Vishal |                                                 
-| Sprint 3         |        | Anshul |                                                  
-| Sprint 3         |        | Vishal |                                               
+| Sprint 1         |  :x:   | Anshul | 
+| Sprint 1         |  :x:   | Vishal |                                                
+| Sprint 2         |  :x:   | Anshul |                                                  
+| Sprint 2         |  :x:   | Vishal |                                                 
+| Sprint 3         |  :x:   | Anshul |                                                  
+| Sprint 3         |  :x:   | Vishal |                                               
 
 
