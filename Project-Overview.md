@@ -36,4 +36,34 @@ Following other hardware peripherals will be used in the project:
 - Cross compilation for Buildroot and Yocto.
 - Device driver development in kernel space.
 
+# New Content
+- Interfacing with the Temperature & Humidity Sensor using I2C driver.
+- Interfacing with the Distance Sensor using I2C driver.
+- Interfacing with the LCD with I2C driver/DSI/HDMI.
+- Developing GUI for the display on C/C++ open source framework.
+- Interfacing with the LEDs and Buttons using GPIO.
+
+# Source Code Organization
+- [Buildroot repository for client](https://github.com/cu-ecen-aeld/final-project-Anshul-99).
+- [Yocto/Buildroot repository for server](https://github.com/cu-ecen-aeld/final-project-vishalraj3112.git).
+
+# Group Overview
+
+## Team project members:
+### Anshul Somani:
+- Driver development for temperature and humidity sensor.
+- Client socket communication
+- Developing the Buildroot image for client.
+- Adding elements to the GUI using open source library. 
+
+### Vishal Raj:
+- Driver development for distance sensor.
+- Graphical user interface code for raspberry pi.
+- Server socket communication code on Rpi.
+- Buildroot/yocto image development for server board including the display library installation.
+
+# Schedule Page
+
+
+
 
