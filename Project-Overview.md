@@ -30,5 +30,10 @@ Following other hardware peripherals will be used in the project:
 - [GPIO driver for Linux](https://www.ridgerun.com/developer/wiki/index.php/Gpio-int-test.c).
 
 
+# Previously Discussed Content
+- Server-Client Socket communication from Assignment 5
+- Build scripts for Buildroot and Yocto.
+- Cross compilation for Buildroot and Yocto.
+- Device driver development in kernel space.
 
 
