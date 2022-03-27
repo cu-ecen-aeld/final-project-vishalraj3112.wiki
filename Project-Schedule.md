@@ -33,6 +33,6 @@ Please use these status icons for the status column:
 | Sprint 3         |  :x:   | Vishal | Develop the Graphical interface code.|
 | Sprint 3         |  :x:   | Vishal | Develop display interface driver code(if required for OLED I2C)|
 | Sprint 3         |  :x:   | Vishal | Install & test the executable using buildroot/yocto on the target board.|        
-|                  |        |        |                                                            |                                       
+                                      
 
 
