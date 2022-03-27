@@ -63,7 +63,7 @@ Following other hardware peripherals will be used in the project:
 - Buildroot/yocto image development for server board including the display library installation.
 
 # Schedule Page
-
+[Project schedule](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/wiki/Project-Schedule).
 
 
 
