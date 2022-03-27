@@ -7,5 +7,5 @@ The goal of our project is to design an embedded linux device useful in multiple
 
 ## Block Diagram
 
-#Target Build System
+# Target Build System
 We will be using Buildroot as the target build system on one of the boards and Yocto as the build system on the other board. 
