@@ -53,14 +53,14 @@ Following other hardware peripherals will be used in the project:
 ### Anshul Somani:
 - Driver development for temperature and humidity sensor.
 - Client socket communication
-- Developing the Buildroot image for client.
+- Developing the Buildroot image for Client.
 - Adding elements to the GUI using open source library. 
 
 ### Vishal Raj:
 - Driver development for distance sensor.
 - Graphical user interface code for raspberry pi.
 - Server socket communication code on Rpi.
-- Buildroot/yocto image development for server board including the display library installation.
+- Buildroot/yocto image development for Server board including the display library installation.
 
 # Schedule Page
 [Project schedule](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/wiki/Project-Schedule).
