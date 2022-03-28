@@ -49,6 +49,7 @@ Following other hardware peripherals will be used in the project:
 # Source Code Organization
 - [Buildroot repository for client](https://github.com/cu-ecen-aeld/final-project-Anshul-99).
 - [Yocto/Buildroot repository for server](https://github.com/cu-ecen-aeld/final-project-vishalraj3112.git).
+- [Shared application code repository](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared).
 
 # Group Overview
 
