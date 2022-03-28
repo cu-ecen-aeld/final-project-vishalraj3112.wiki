@@ -20,7 +20,7 @@ Please use these status icons for the status column:
 | Sprint 2         |  :x:   | Anshul | Setup and understand the working of GUI library.  |                                             
 | Sprint 2         |  :x:   | Vishal | Understand I2C kernel driver and develop the driver code for distance sensor.|    
 | Sprint 2         |  :x:   | Vishal | Unit testing for sensor driver working.|
-| Sprint 2         |  :x:   | Vishal | Server socket communication code for RPI.|
+| Sprint 2         |  :x:   | Vishal | Server socket communication code for beaglebone.|
 | Sprint 2         |  :x:   | Vishal | Unit testing for server socket implementation.|                                          
 | Sprint 3         |  :x:   | Anshul | Implement Client Socket Communication.|         
 | Sprint 3         |  :x:   | Anshul | Unit testing for server-client communication.|
