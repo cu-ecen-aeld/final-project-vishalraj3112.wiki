@@ -6,7 +6,7 @@ Buildroot/yocto are the two frameworks for generating custom linux distributions
 The goal of our project is to design an embedded linux device useful in multiple applications like home/commercial monitoring, automobile dashboard system which includes multiple sensor inputs to capture various parameters which might be useful in a particular application. One of our aims would be to develop the necessary device drivers needed to read sensor inputs. The other aim is to develop a client server model which would involve sending the sensor data from the client board, to the server board which will be used for logging, displaying and controlling any other peripheral according to sensor input. For the display, we would be developing a graphical interface to give a better representation of the various parameters and also to control them. Our motivation to do this project is to understand the various aspect related to embedded linux development like device drivers for interfacing with external hardware, client-server communication to learn remote communication and control in embedded linux, custom linux distribution deployment on hardware using buildroot/yocto and GUI development for embedded linux device.
 
 ## Block Diagram
-![](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/blob/main/resources/project%20block%20diagram.png)
+![](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/blob/main/resources/project_block_diagram.png)
 
 
 # Target Build System
