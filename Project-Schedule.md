@@ -17,8 +17,7 @@ Please use these status icons for the status column:
 | Sprint 1         | :heavy_check_mark:  | Vishal | [Build the yocto image targeted for the hardware](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/1)|
 | Sprint 1         | :heavy_check_mark:  | Vishal | [Build the QT library for Yocto](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/4)|
 | Sprint 2         |  :heavy_plus_sign:  | Vishal | [Setup the development environment for GUI development](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/5)|
-| Sprint 2         |  :x:   | Vishal | Server socket communication code for beaglebone.|
-| Sprint 2         |  :x:   | Vishal | Unit testing for server socket implementation.|                                                 
+| Sprint 2         |  :x:   | Vishal | [Server socket communication code for beaglebone](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/5).|                                                
 | Sprint 2         |  :heavy_plus_sign:   | Anshul | [Interface the temperature and humidity sensor with BBB](https://github.com/cu-ecen-aeld/final-project-Anshul-99/issues/2) |    
 | Sprint 2         |  :x:   | Anshul | [Setup and understand the working of GUI library](https://github.com/cu-ecen-aeld/final-project-Anshul-99/issues/3)  |                                                                                      
 | Sprint 3         |  :x:   | Anshul | Implement Client Socket Communication.|         
