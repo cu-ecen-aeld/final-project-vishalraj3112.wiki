@@ -14,8 +14,7 @@ Please use these status icons for the status column:
 | Target Milestone | Status | Owner  |                         Issue Link                         |
 |------------------|--------|--------|------------------------------------------------------------|
 | Sprint 1         |  :x:   | Anshul | [Use Buildroot to build the kernel image](https://github.com/cu-ecen-aeld/final-project-Anshul-99/issues/1#issue-1182668302) |
-| Sprint 1         |  
-:heavy_check_mark:   | Vishal | [Build the Buildroot/yocto image targeted for the hardware](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/1)|
+| Sprint 1         |   | Vishal | [Build the Buildroot/yocto image targeted for the hardware](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/1)|
 | Sprint 1         |  :x:   | Vishal | [Setup the development environment for GUI development](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/2)|                                                
 | Sprint 2         |  :x:   | Anshul | Interface the temperature and humidity sensor with it. |    
 | Sprint 2         |  :x:   | Anshul | Setup and understand the working of GUI library.  |                                             
