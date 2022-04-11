@@ -26,8 +26,8 @@ Please use these status icons for the status column:
 | Sprint 3         |  :x:   | Anshul | Test the kernel image with all the functionalities on the board.|  
 | Sprint 3         |  :x:   | Vishal | Understand I2C kernel driver and develop the driver code for distance sensor.|    
 | Sprint 3         |  :x:   | Vishal | [Socket Client multi-threaded code](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/7).|                                       
-| Sprint 3         |  :x:   | Vishal | GUI application integration with socket.|
-| Sprint 3         |  :x:   | Vishal | GPIOD package addition and test.|      
+| Sprint 3         |  :x:   | Vishal | [GUI application integration with socket](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/8).|
+| Sprint 3         |  :x:   | Vishal | [GPIOD package addition and test](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/9).|      
                                       
 
 
