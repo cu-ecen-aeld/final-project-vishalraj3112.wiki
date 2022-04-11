@@ -25,10 +25,9 @@ Please use these status icons for the status column:
 | Sprint 3         |  :x:   | Anshul | Adding elements to the GUI using open source library.|
 | Sprint 3         |  :x:   | Anshul | Test the kernel image with all the functionalities on the board.|  
 | Sprint 3         |  :x:   | Vishal | Understand I2C kernel driver and develop the driver code for distance sensor.|    
-| Sprint 3         |  :x:   | Vishal | Unit testing for sensor driver working.|                                       
-| Sprint 3         |  :x:   | Vishal | Develop the Graphical interface code.|
-| Sprint 3         |  :x:   | Vishal | Develop display interface driver code(if required for OLED I2C)|
-| Sprint 3         |  :x:   | Vishal | Install & test the executable using buildroot/yocto on the target board.|        
+| Sprint 3         |  :x:   | Vishal | Socket Server multi-threaded code.|                                       
+| Sprint 3         |  :x:   | Vishal | GUI application integration with socket.|
+| Sprint 3         |  :x:   | Vishal | GPIOD package addition and test.|      
                                       
 
 
