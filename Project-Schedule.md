@@ -21,9 +21,9 @@ Please use these status icons for the status column:
 | Sprint 2         |  :heavy_plus_sign:   | Anshul | [Interface the temperature and humidity sensor with BBB](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/1) |    
 | Sprint 2         |  :heavy_check_mark:   | Anshul | [Implement Client Socket Communication](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/3)| 
 | Sprint 3         |  :x:   | Anshul | [Setup and understand the working of GUI library](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/2)  |                                                                                              
-| Sprint 3         |  :x:   | Anshul | [Adding elements to the GUI using open source library](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/4)|
-| Sprint 3         |  :x:   | Anshul | [Integrate server and sensor code using multithreading](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/5)| 
-| Sprint 3         |  :x:   | Anshul | [Test the kernel image with all the functionalities on the board](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/6)|    
+| Sprint 3         |  :red_circle:   | Anshul | [Adding elements to the GUI using open source library](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/4)|
+| Sprint 3         |  :red_circle:   | Anshul | [Integrate server and sensor code using multithreading](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/5)| 
+| Sprint 3         |  :red_circle:   | Anshul | [Test the kernel image with all the functionalities on the board](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/6)|    
 | Sprint 3         |  :x:   | Vishal | [Socket Client multi-threaded code](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/7).|                                       
 | Sprint 3         |  :x:   | Vishal | [GUI application integration with socket](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/8).|
 | Sprint 3         |  :x:   | Vishal | [GPIOD package addition and test](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/9).|      
