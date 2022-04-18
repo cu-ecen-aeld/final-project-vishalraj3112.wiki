@@ -25,5 +25,5 @@ Please use these status icons for the status column:
 | Sprint 3         |  :red_circle:   | Anshul | [Test the kernel image with all the functionalities on the board](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared/issues/6)|    
 | Sprint 3         |  :heavy_check_mark: | Vishal | [Socket Client multi-threaded code](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/7).|                                       
 | Sprint 3         |  :heavy_check_mark: | Vishal | [GUI application integration with socket](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/8).|
-| Sprint 3         |  :x:   | Vishal | [GPIOD package addition and test](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/9).|                              
+| Sprint 3         |  :heavy_check_mark:   | Vishal | [GPIOD package addition and test](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/9).|                              
 
