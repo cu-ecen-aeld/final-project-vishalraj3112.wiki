@@ -10,7 +10,7 @@ The goal of our project is to design an embedded linux device useful in multiple
 
 
 # Target Build System
-We will be using Buildroot as the target build system on one of the boards and Yocto as the build system on the other board. 
+We will be using Buildroot as the target build system for the server Beaglebone board and yocto for the client Raspberry Pi board.
 
 # Hardware Platform
 We plan to use one Raspberry Pi 3B+ as the client and one BeagleBone Black as the server.
@@ -23,12 +23,9 @@ Following other hardware peripherals will be used in the project:
 
 # Open Source Projects Used
 - [QT5 GUI library for Rpi](https://mechatronicsblog.com/cross-compile-and-deploy-qt-5-12-for-raspberry-pi/).
-- [Ugfx gui library for Rpi](https://wiki.ugfx.io/index.php/Raspberry_Pi).
-- [Lvgl gui library for Rpi](https://docs.lvgl.io/master/get-started/quick-overview.html).
-- [GUIslice library for Rpi](https://github.com/ImpulseAdventure/GUIslice).
 - [I2C driver](https://www.kernel.org/doc/Documentation/i2c/dev-interface).
 - [GPIO driver](https://www.ridgerun.com/developer/wiki/index.php/Gpio-int-test.c).
-
+- [GPIO driver for Yocto](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/.)
 
 # Previously Discussed Content
 - Server-Client Socket communication from Assignment 5
@@ -48,7 +45,7 @@ Following other hardware peripherals will be used in the project:
 
 # Source Code Organization
 - [Buildroot repository for server](https://github.com/cu-ecen-aeld/final-project-Anshul-99).
-- [Yocto/Buildroot repository for client](https://github.com/cu-ecen-aeld/final-project-vishalraj3112.git).
+- [Yocto repository for client](https://github.com/cu-ecen-aeld/final-project-vishalraj3112.git).
 - [Shared application code repository](https://github.com/cu-ecen-aeld/finalproject-vishal-anshul-shared).
 
 # Group Overview
@@ -61,10 +58,11 @@ Following other hardware peripherals will be used in the project:
 - Adding elements to the GUI using open source library. 
 
 ### Vishal Raj:
-- Driver development for distance sensor.
 - Graphical user interface code for raspberry pi.
-- Server socket communication code for BeagleBone Black.
-- Buildroot/yocto image development for client board including the display library installation.
+- Client socket communication code for Raspberrypi .
+- Yocto image development for raspberrypi.
+- QT5 library configuration and setup for yocto.
+- GUI development environment setup on host.
 
 # Schedule Page
 [Project schedule](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/wiki/Project-Schedule).
