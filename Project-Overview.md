@@ -17,25 +17,23 @@ We plan to use one Raspberry Pi 3B+ as the client and one BeagleBone Black as th
 
 Following other hardware peripherals will be used in the project:
 - Temperature and Humidity Sensor.
-- Distance Sensor.
+- Distance Sensor (faulty). We are trying to arrange a different sensor to replace this.
 - LCD Display.
 - LEDs and Buttons (Stretch Goal).
 
 # Open Source Projects Used
 - [QT5 GUI library for Rpi](https://mechatronicsblog.com/cross-compile-and-deploy-qt-5-12-for-raspberry-pi/).
 - [I2C driver](https://www.kernel.org/doc/Documentation/i2c/dev-interface).
-- [GPIO driver](https://www.ridgerun.com/developer/wiki/index.php/Gpio-int-test.c).
 - [GPIO driver for Yocto](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/.)
 
 # Previously Discussed Content
 - Server-Client Socket communication from Assignment 5
 - Build scripts for Buildroot and Yocto.
 - Cross compilation for Buildroot and Yocto.
-- Device driver development in kernel space.
 
 # New Content
 - Interfacing with the Temperature & Humidity Sensor using I2C driver.
-- Interfacing with the Distance Sensor using I2C driver.
+- Interfacing with the Distance Sensor using I2C driver. (The distance sensor is faulty. We are trying to arrange a different sensor to replace it)
 - Interfacing with the LCD with I2C driver/DSI/HDMI.
 - Developing GUI for the display on C/C++ open source framework.
 - Interfacing with the LEDs and Buttons using GPIO (Stretch Goal).
@@ -52,10 +50,11 @@ Following other hardware peripherals will be used in the project:
 
 ## Team project members:
 ### Anshul Somani:
-- Driver development for temperature and humidity sensor.
+- Interfacing temperature and humidity sensor (Si7021).
+- Interfacing distance sensor (SparkX Distance Sensor - TMF8801 (Qwiic)). (The distance sensor is faulty. We are trying to arrange a different sensor to replace it)
 - Client socket communication for Raspberry Pi 3B+
 - Developing the Buildroot image for BeagleBone Black.
-- Adding elements to the GUI using open source library. 
+- Interfacing the sensor and server socket code. 
 
 ### Vishal Raj:
 - Graphical user interface code for raspberry pi.
