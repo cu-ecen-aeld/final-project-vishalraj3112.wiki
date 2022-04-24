@@ -27,5 +27,5 @@ Please use these status icons for the status column:
 | Sprint 3         |  :heavy_check_mark: | Vishal | [Socket Client multi-threaded code](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/7).|                                       
 | Sprint 3         |  :heavy_check_mark: | Vishal | [GUI application integration with socket](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/8).|
 | Sprint 3         |  :heavy_check_mark:   | Vishal | [GPIOD package addition and test](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/issues/9).|                              
-| Final week        |  :x:   | Vishal | [Final GUI refinement with new sensor]().|  
-| Final week         |  :x:   | Vishal | [GUI intergration with GPIO control and overall system testing]().| 
+| Final week        |  :heavy_check_mark:   | Vishal | [Final GUI refinement with new sensor]().|  
+| Final week         |  :heavy_check_mark:   | Vishal | [GUI intergration with GPIO control and overall system testing]().| 
