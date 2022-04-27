@@ -66,5 +66,6 @@ Following other hardware peripherals will be used in the project:
 # Schedule Page
 [Project schedule](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/wiki/Project-Schedule).
 
-
+# Student Video Demos
+[Vishal's final project video]
 
