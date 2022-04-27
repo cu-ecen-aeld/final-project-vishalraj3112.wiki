@@ -19,7 +19,7 @@ The challenges I faced during the development of this project were:
 * Interfacing the GPIO functionality to access it directly from the GUI application.
 * Understating the QT5 GUI development framework and its C++ based API documentation.
 
-## Learnings:
+## Learnings
 * Understanding of custom embedded linux distribution generation using yocto on a target hardware.
 * GUI development in C++ using QT5 library.
 * Client socket application development for parsing packets.
