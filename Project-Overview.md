@@ -17,7 +17,8 @@ We plan to use one Raspberry Pi 3B+ as the client and one BeagleBone Black as th
 
 Following other hardware peripherals will be used in the project:
 - Temperature and Humidity Sensor.
-- Distance Sensor (faulty). We are trying to arrange a different sensor to replace this.
+- Distance Sensor (faulty). 
+- Light Sensor. 
 - LCD Display.
 - LEDs and Buttons (Stretch Goal).
 
@@ -33,7 +34,7 @@ Following other hardware peripherals will be used in the project:
 
 # New Content
 - Interfacing with the Temperature & Humidity Sensor using I2C driver.
-- Interfacing with the Distance Sensor using I2C driver. (The distance sensor is faulty. We are trying to arrange a different sensor to replace it)
+- Interfacing with the Light Sensor using I2C driver.
 - Interfacing with the LCD with I2C driver/DSI/HDMI.
 - Developing GUI for the display on C/C++ open source framework.
 - Interfacing with the LEDs and Buttons using GPIO (Stretch Goal).
@@ -51,7 +52,7 @@ Following other hardware peripherals will be used in the project:
 ## Team project members:
 ### Anshul Somani:
 - Interfacing temperature and humidity sensor (Si7021).
-- Interfacing distance sensor (SparkX Distance Sensor - TMF8801 (Qwiic)). (The distance sensor is faulty. We are trying to arrange a different sensor to replace it)
+- Interfacing light sensor (Adafruit Light Sensor - TSL2591).
 - Client socket communication for Raspberry Pi 3B+
 - Developing the Buildroot image for BeagleBone Black.
 - Interfacing the sensor and server socket code. 
@@ -68,4 +69,5 @@ Following other hardware peripherals will be used in the project:
 
 # Student Video Demos
 [Vishal's Final Project video wiki page](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/wiki/Vishal's-final-project-video)
+[Anshul's Final Project video wiki page](https://github.com/cu-ecen-aeld/final-project-Anshul-99/wiki/Anshul's-Final-Project-Video)
 
