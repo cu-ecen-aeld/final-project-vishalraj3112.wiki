@@ -35,9 +35,9 @@ Following other hardware peripherals will be used in the project:
 # New Content
 - Interfacing with the Temperature & Humidity Sensor using I2C driver.
 - Interfacing with the Light Sensor using I2C driver.
-- Interfacing with the LCD with I2C driver/DSI/HDMI.
+- Interfacing with external display using HDMI and QT5.
 - Developing GUI for the display on C/C++ open source framework.
-- Interfacing with the LEDs and Buttons using GPIO (Stretch Goal).
+- Interfacing with the LEDs using GPIO.
 
 # Shared Material
 - NA
