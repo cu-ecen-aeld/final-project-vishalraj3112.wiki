@@ -62,7 +62,7 @@ Following other hardware peripherals will be used in the project:
 - Client socket communication code for Raspberrypi .
 - Yocto image development for raspberrypi.
 - QT5 library configuration and setup for yocto.
-- GUI development environment setup on host.
+- LibGPIOd integration in yocto.
 
 # Schedule Page
 [Project schedule](https://github.com/cu-ecen-aeld/final-project-vishalraj3112/wiki/Project-Schedule).
